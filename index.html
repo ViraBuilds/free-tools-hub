@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Tools Hub — 19 free &amp; open-source tools by ViraBuilds</title>
+  <meta name="description" content="One front door to 19 free, open-source ViraBuilds tools for paperwork, small business, marketing, bots and creators. Search and filter them all — no signup, no tracking.">
+  <link rel="canonical" href="https://virabuilds.github.io/free-tools-hub/">
+  <meta property="og:title" content="Free Tools Hub — ViraBuilds">
+  <meta property="og:description" content="19 free, open-source tools. 14 run live in your browser. No signup, no tracking.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://virabuilds.github.io/free-tools-hub/">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b0f16" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f6fa" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%230b0f16'/%3E%3Cpath%20d='M18%2040%2032%2016l14%2024'%20fill='none'%20stroke='%2334d399'%20stroke-width='6'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ft-hub-theme");
+        var theme = saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (err) { /* CSS default (dark) applies */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tools">Skip to tools</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">ViraBuilds <span class="brand-sub">/ free-tools-hub</span></a>
+      <button id="theme-toggle" type="button" title="Switch color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M19.4 4.6l-2.1 2.1M6.7 17.3l-2.1 2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+        <span class="theme-label">Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="hero-kicker">Free &amp; open source · No signup · No tracking</p>
+      <h1>Every ViraBuilds tool, <span class="grad">one front door</span>.</h1>
+      <p class="hero-sub">19 small, honest tools for paperwork, small business, marketing, bots and creators. 14 run live in your browser; the other 5 are source-only — clone, self-host, or read the code.</p>
+      <p class="hero-note">Many of these replace tools people pay monthly for — here they are free and open source. What you save depends on what you would otherwise pay for.</p>
+      <ul class="hero-stats">
+        <li id="stat-tools">19 tools</li>
+        <li id="stat-demos">14 live demos</li>
+        <li id="stat-source">5 source-only</li>
+      </ul>
+    </section>
+
+    <section class="controls container" aria-label="Search and filter tools">
+      <div class="search-wrap">
+        <label for="tool-search">Search tools</label>
+        <input id="tool-search" type="search" placeholder="Try “invoice”, “QR” or “telegram”…" autocomplete="off" spellcheck="false">
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+      <p id="result-count" class="result-count" role="status" aria-live="polite">Loading tools…</p>
+    </section>
+
+    <section id="tools" class="tools-section container" aria-label="Tools" tabindex="-1">
+      <div id="grid" class="grid"></div>
+      <noscript><p class="empty">The tool list, search and filters need JavaScript. Enable it, or find every tool linked in this repo’s README.</p></noscript>
+      <div id="empty" class="empty" hidden>
+        <h2>No tools match</h2>
+        <p>Nothing matches that search in this category. Try another word, or clear everything.</p>
+        <button id="reset-btn" type="button" class="btn-reset">Clear search &amp; filters</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-lead">Built by <a href="https://github.com/ViraBuilds" target="_blank" rel="noopener">ViraBuilds</a> — Vira, 18, coding and shipping small tools in public.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://github.com/ViraBuilds" target="_blank" rel="noopener">GitHub profile</a>
+        <a href="https://virabuilds.github.io/vira-portfolio/" target="_blank" rel="noopener">Portfolio</a>
+        <a href="mailto:viramanganew@gmail.com">viramanganew@gmail.com</a>
+      </nav>
+      <p class="fine">MIT licensed. Local-first by default — tools that send data anywhere say so on their card.</p>
+    </div>
+  </footer>
+</body>
+</html>

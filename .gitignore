@@ -1,0 +1,16 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs and temp files
+*.log
+tmp/
+
+# The profile README belongs in the ViraBuilds/ViraBuilds profile repo, not in this hub repo:
+PROFILE-README.md
