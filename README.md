@@ -5,7 +5,7 @@ One front door to every live ViraBuilds tool: 19 free, open-source tools for sma
 - **Live demo:** https://virabuilds.github.io/free-tools-hub/
 - **Source:** https://github.com/ViraBuilds/free-tools-hub
 
-![Screenshot of the Free Tools Hub](https://api.microlink.io?url=https%3A%2F%2Fvirabuilds.github.io%2Ffree-tools-hub%2F&screenshot=true&meta=false&embed=screenshot.url)
+![Screenshot of the Free Tools Hub](https://api.microlink.io?url=https%3A%2F%2Fvirabuilds.github.io%2Ffree-tools-hub%2F&screenshot=true&meta=false&embed=screenshot.url&force=true)
 
 ## What it does
 
